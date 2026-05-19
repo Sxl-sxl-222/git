@@ -1,0 +1,16 @@
+# WorkBuddy 本地工作数据
+.workbuddy/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Env
+.env
+.env.local
